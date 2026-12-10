@@ -55,8 +55,8 @@ const About = () => {
 
           {/* Download CV */}
           <a
-            href="/desktop/Oluwaseun-Raji-CV.pdf"
-            download="Oluwaseun-Raji-CV.pdf"
+            href="/desktop/Oluwaseun-Raji-CV1.pdf"
+            download="Oluwaseun-Raji-CV1.pdf"
             className="mt-8 inline-flex items-center bg-[#030b20]
   px-6 py-3 text-sm font-semibold text-white
   transition-colors hover:bg-red-400"
